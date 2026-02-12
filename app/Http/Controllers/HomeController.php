@@ -196,7 +196,6 @@ class HomeController extends Controller
 
       define('RS_APP_ID', $data['social_media'][0]['app_id']);
       define('RS_APP_SECRET', $data['social_media'][0]['app_secret'] );
-      //define('RS_APP_TOKEN', 'EAAHS2I27fuQBAHIa4ekGi2NneV1UsJe6jxMWbChbmVxVZAt1mrvFw7kXF7TpMcTxZCdKaa0oBZAk5ovmHXbOqwVH1dHDZBLbHD4QMDfQmasKdJ4O3BFSnAbMAsJRvcjkWIuz1Jvutmdjhjj7sbjy7yKoFwdXUEkZD');
       define('RS_APP_TOKEN', $data['social_media'][0]['app_token']);
       
       $fb_error =  0;    
